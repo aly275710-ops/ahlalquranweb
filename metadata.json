@@ -1,0 +1,6 @@
+{
+  "name": "TOONHUB",
+  "description": "A full-viewport 3D character-figurine carousel hero section called TOONHUB.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
